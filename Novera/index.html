@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Novéra — Glow Beyond Ordinary</title>
+  <meta name="description" content="Novéra — Soft, clean skincare and lifestyle essentials. Glow beyond ordinary." />
+
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;1,400&family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="#">Novéra</a>
+      <nav class="nav" id="desktopNav">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#ritual">Ritual</a>
+        <a href="#testimonials">Love</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <button class="hamburger" id="hamburger" aria-label="Open menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="#about"       onclick="closeMobile()">About</a>
+      <a href="#products"    onclick="closeMobile()">Products</a>
+      <a href="#ritual"      onclick="closeMobile()">Ritual</a>
+      <a href="#testimonials"onclick="closeMobile()">Love</a>
+      <a href="#contact"     onclick="closeMobile()">Contact</a>
+    </div>
+  </header>
+
+  <!-- MARQUEE -->
+  <div class="marquee-strip">
+    <div class="marquee-track">
+      <span>Free shipping over ₹999</span><span class="dot">✦</span>
+      <span>100% Vegan</span><span class="dot">✦</span>
+      <span>Dermatologist Tested</span><span class="dot">✦</span>
+      <span>Small-batch Crafted</span><span class="dot">✦</span>
+      <span>No Parabens · No Sulphates</span><span class="dot">✦</span>
+      <span>Eco Packaging</span><span class="dot">✦</span>
+      <span>Free shipping over ₹999</span><span class="dot">✦</span>
+      <span>100% Vegan</span><span class="dot">✦</span>
+      <span>Dermatologist Tested</span><span class="dot">✦</span>
+      <span>Small-batch Crafted</span><span class="dot">✦</span>
+      <span>No Parabens · No Sulphates</span><span class="dot">✦</span>
+      <span>Eco Packaging</span><span class="dot">✦</span>
+    </div>
+  </div>
+
+  <!-- HERO -->
+  <section class="hero" id="home">
+    <div class="container hero-grid">
+      <div class="hero-copy fade">
+        <p class="hero-eyebrow">✦ Small-batch · Vegan · Clean</p>
+        <h1>Glow<br><em>beyond</em><br>ordinary.</h1>
+        <p class="tagline">Gentle skincare and joyful rituals crafted for everyday radiance. Every drop made with love, tested with care.</p>
+        <div class="hero-btns">
+          <a class="cta" href="#products">Shop the Collection</a>
+          <a class="cta-ghost" href="#about">Our Story</a>
+        </div>
+        <div class="hero-features">
+          <span>🌿 Vegan</span>
+          <span>🧪 Derm Tested</span>
+          <span>♻️ Eco Pack</span>
+        </div>
+      </div>
+
+      <div class="hero-art fade fade-delay">
+        <div class="blob blob-1" aria-hidden="true">
+          <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <path fill="#ffd6ea" d="M44.6,-60.6C57.8,-52.5,67.9,-40.1,71.3,-26.2C74.6,-12.3,71.2,3.2,63.2,17.8C55.2,32.4,42.6,46.1,27.4,55.5C12.3,65,-5.5,70.1,-21.3,66.6C-37.1,63.1,-51.1,51.1,-59.9,36.6C-68.6,22.1,-72.1,5.1,-69.5,-11.3C-66.9,-27.6,-58.2,-43.3,-44,-52.7C-29.9,-62.1,-14.9,-65.1,-0.3,-64C14.3,-62.9,28.6,-57.9,44.6,-60.6Z" transform="translate(100 100)"/>
+          </svg>
+        </div>
+        <div class="hero-card">
+          <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=600&auto=format&fit=crop" alt="Novéra Vitamin C Glow Serum">
+          <div class="hero-card-label">
+            <span class="hcl-name">Vitamin C Glow Serum</span>
+            <span class="hcl-price">₹799</span>
+          </div>
+        </div>
+        <div class="hero-badge">⭐ 4.9 · 2.3k reviews</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="container">
+      <p class="section-label fade">Our Story</p>
+      <h2 class="fade">Skincare that feels<br>like a <em>hug.</em></h2>
+      <p class="lead fade">Novéra was born from a simple belief — your skincare should be as gentle and joyful as the rituals you build around it. We make small-batch, clean formulas that actually work, and look beautiful on your shelf.</p>
+      <div class="split fade">
+        <div class="split-card">
+          <h3>🌱 Our Promise</h3>
+          <p>No parabens, sulphates or synthetic fragrance. Kind to skin and kind to the planet — cruelty-free and largely plastic-light.</p>
+        </div>
+        <div class="split-card">
+          <h3>🧬 From Lab to Love</h3>
+          <p>Formulated with dermatologists, tested gently on sensitive skin, and packaged with sustainable materials.</p>
+        </div>
+        <div class="split-card">
+          <h3>🌍 Small-batch Made</h3>
+          <p>Every batch is crafted in limited quantities so you always get the freshest, most potent formula possible.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section class="ingredients" id="ingredients">
+    <div class="container">
+      <p class="section-label fade" style="text-align:center">What's inside</p>
+      <h2 class="fade" style="text-align:center">Powered by nature's best</h2>
+      <div class="ing-grid fade">
+        <div class="ing-item">
+          <div class="ing-icon">🍊</div>
+          <strong>Vitamin C</strong>
+          <p>Brightens & evens skin tone</p>
+        </div>
+        <div class="ing-item">
+          <div class="ing-icon">💧</div>
+          <strong>Hyaluronic Acid</strong>
+          <p>Deep hydration, plump skin</p>
+        </div>
+        <div class="ing-item">
+          <div class="ing-icon">🌿</div>
+          <strong>Niacinamide</strong>
+          <p>Calms redness, minimises pores</p>
+        </div>
+        <div class="ing-item">
+          <div class="ing-icon">🌸</div>
+          <strong>Centella Asiatica</strong>
+          <p>Soothes & repairs skin barrier</p>
+        </div>
+        <div class="ing-item">
+          <div class="ing-icon">🫐</div>
+          <strong>Peptides</strong>
+          <p>Firms & boosts collagen</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRODUCTS -->
+  <section class="products" id="products">
+    <div class="container">
+      <p class="section-label fade">Collections</p>
+      <h2 class="fade">Essentials for your glow ritual</h2>
+      <p class="sub fade">Nourishing, lightweight, and made for all skin types.</p>
+
+      <div class="product-grid">
+
+        <article class="product fade">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1556228720-195a672e8a03?q=80&w=600&auto=format&fit=crop" alt="Vitamin C Glow Serum">
+            <span class="prod-tag">Best Seller</span>
+          </div>
+          <div class="prod-body">
+            <h4>Vitamin C Glow Serum</h4>
+            <p class="prod-desc">15% Vit C + ferulic acid. Fades dark spots in 4 weeks.</p>
+            <div class="prod-footer">
+              <span class="price">₹799</span>
+              <button class="add-btn" onclick="addToCart(this,'Vitamin C Glow Serum')">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product fade">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1571781926291-c477ebfd024b?q=80&w=600&auto=format&fit=crop" alt="Hydra Dew Moisturiser">
+            <span class="prod-tag new">New</span>
+          </div>
+          <div class="prod-body">
+            <h4>Hydra Dew Moisturiser</h4>
+            <p class="prod-desc">Gel-cream with HA + ceramides. 72-hour hydration, non-greasy.</p>
+            <div class="prod-footer">
+              <span class="price">₹699</span>
+              <button class="add-btn" onclick="addToCart(this,'Hydra Dew Moisturiser')">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product fade">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1608248543803-ba4f8c70ae0b?q=80&w=600&auto=format&fit=crop" alt="Silk Glow Sheet Mask">
+          </div>
+          <div class="prod-body">
+            <h4>Silk Glow Sheet Mask (Pack of 3)</h4>
+            <p class="prod-desc">Centella + peptide essence. 20 minutes to glass skin.</p>
+            <div class="prod-footer">
+              <span class="price">₹499</span>
+              <button class="add-btn" onclick="addToCart(this,'Silk Glow Sheet Mask')">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="product fade">
+          <div class="prod-img-wrap">
+            <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=600&auto=format&fit=crop" alt="Rose Lip Treatment">
+            <span class="prod-tag fave">Fan Fave</span>
+          </div>
+          <div class="prod-body">
+            <h4>Rose Lip Treatment</h4>
+            <p class="prod-desc">Rosehip oil + shea butter. Heals, plumps, and perfects.</p>
+            <div class="prod-footer">
+              <span class="price">₹299</span>
+              <button class="add-btn" onclick="addToCart(this,'Rose Lip Treatment')">+ Add</button>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <div class="cta-row fade">
+        <a class="cta-outline" href="#contact">Request Wholesale</a>
+        <a class="cta" href="#contact">Custom Orders</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- RITUAL / HOW IT WORKS -->
+  <section class="ritual" id="ritual">
+    <div class="container">
+      <p class="section-label fade" style="text-align:center">The Ritual</p>
+      <h2 class="fade" style="text-align:center">Your 4-step morning glow routine</h2>
+      <div class="steps fade">
+        <div class="step">
+          <div class="step-num">1</div>
+          <h4>Cleanse</h4>
+          <p>Gently remove overnight impurities with a mild, pH-balanced cleanser.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">2</div>
+          <h4>Serum</h4>
+          <p>Apply 2–3 drops of Vitamin C Glow Serum. Pat in gently, don't rub.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">3</div>
+          <h4>Moisturise</h4>
+          <p>Lock in the serum with Hydra Dew. Dewy, never sticky.</p>
+        </div>
+        <div class="step">
+          <div class="step-num">4</div>
+          <h4>SPF — always!</h4>
+          <p>Seal it with broad-spectrum SPF 50. Sun protection = anti-ageing.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container">
+      <p class="section-label fade" style="text-align:center">Customer Love</p>
+      <h2 class="fade" style="text-align:center">Real results, real people</h2>
+      <div class="test-grid">
+        <div class="test-card fade">
+          <div class="stars">★★★★★</div>
+          <blockquote>"My skin actually feels calmer, and the glow is real. Packaging is beautiful too!"</blockquote>
+          <div class="reviewer"><div class="avatar">RK</div><div><strong>Rhea K.</strong><span>Mumbai</span></div></div>
+        </div>
+        <div class="test-card fade">
+          <div class="stars">★★★★★</div>
+          <blockquote>"Lightweight, not sticky, and it layers perfectly under sunscreen. Completely obsessed."</blockquote>
+          <div class="reviewer"><div class="avatar">SA</div><div><strong>Sana A.</strong><span>Delhi</span></div></div>
+        </div>
+        <div class="test-card fade">
+          <div class="stars">★★★★★</div>
+          <blockquote>"I gifted the set to my sister — she literally cried when she opened it. Packaging is A+."</blockquote>
+          <div class="reviewer"><div class="avatar">MM</div><div><strong>Meera M.</strong><span>Pune</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NEWSLETTER -->
+  <section class="newsletter">
+    <div class="container newsletter-inner fade">
+      <h2>Glow tips in your inbox 💌</h2>
+      <p>Join 12,000+ subscribers for skincare tips, exclusive drops & member discounts.</p>
+      <form class="nl-form" onsubmit="handleNewsletter(event)">
+        <input type="email" placeholder="your@email.com" required>
+        <button type="submit">Subscribe</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="container contact-grid">
+      <div class="fade">
+        <p class="section-label">Get in touch</p>
+        <h2>Say hello ✦</h2>
+        <p class="lead">Questions, collabs, or wanting to stock Novéra? Drop us a note and we'll reply within 48 hours.</p>
+        <ul class="contact-info">
+          <li>📧 hello@novera.example</li>
+          <li>📸 @novera on Instagram</li>
+          <li>🕐 Mon–Fri, 10am–6pm IST</li>
+        </ul>
+        <div class="ships-to">
+          <p class="section-label" style="margin-bottom:0.5rem">We ship to</p>
+          <div class="ship-badges">
+            <span>🇮🇳 India</span><span>🇦🇪 UAE</span><span>🇬🇧 UK</span><span>🇺🇸 USA</span><span>🇸🇬 Singapore</span>
+          </div>
+        </div>
+      </div>
+      <form class="contact-form fade" onsubmit="handleContact(event)">
+        <div class="form-row">
+          <label>Name<input type="text" placeholder="Enter your full name" required></label>
+        </div>
+        <label>Email<input type="email" placeholder="you@domain.com" required></label>
+        <label>Reason
+          <select>
+            <option>General enquiry</option>
+            <option>Wholesale / Retail</option>
+            <option>Collaboration</option>
+            <option>Order issue</option>
+            <option>Press</option>
+          </select>
+        </label>
+        <label>Message<textarea rows="4" placeholder="Tell us what's up..." required></textarea></label>
+        <button type="submit" class="btn-form">Send Message →</button>
+        <p class="form-note">We'll never share your data. Promise. 🌿</p>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#">Novéra</a>
+        <p>Gentle skincare crafted for everyday radiance. Made with love in India.</p>
+      </div>
+      <div class="footer-col">
+        <h5>Shop</h5>
+        <a href="#products">All Products</a>
+        <a href="#products">Serums</a>
+        <a href="#products">Moisturisers</a>
+        <a href="#products">Masks</a>
+        <a href="#products">Gift Sets</a>
+      </div>
+      <div class="footer-col">
+        <h5>Company</h5>
+        <a href="#about">About Us</a>
+        <a href="#">Sustainability</a>
+        <a href="#">Press</a>
+        <a href="#contact">Wholesale</a>
+      </div>
+      <div class="footer-col">
+        <h5>Help</h5>
+        <a href="#">Shipping Info</a>
+        <a href="#">Returns</a>
+        <a href="#">Ingredients</a>
+        <a href="#contact">Contact Us</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© <span id="year"></span> Novéra — Glow Beyond Ordinary</p>
+      <nav class="footer-nav">
+        <a href="#about">About</a>
+        <a href="#products">Products</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </footer>
+
+  <button class="back-top" id="backTop" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Mobile menu
+    document.getElementById('hamburger').addEventListener('click', () => {
+      document.getElementById('mobileMenu').classList.toggle('open');
+    });
+    function closeMobile() {
+      document.getElementById('mobileMenu').classList.remove('open');
+    }
+
+    // Back to top
+    window.addEventListener('scroll', () => {
+      document.getElementById('backTop').classList.toggle('visible', window.scrollY > 400);
+    });
+
+    // Scroll fade-in
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+    }, { threshold: 0.12 });
+    document.querySelectorAll('.fade').forEach(el => observer.observe(el));
+
+    // Add to cart feedback
+    function addToCart(btn, name) {
+      const orig = btn.textContent;
+      btn.textContent = '✓ Added!';
+      btn.classList.add('added');
+      setTimeout(() => { btn.textContent = orig; btn.classList.remove('added'); }, 1800);
+    }
+
+    // Newsletter
+    function handleNewsletter(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button');
+      btn.textContent = '✓ You\'re in!';
+      btn.style.background = '#2a8a5a';
+      setTimeout(() => { btn.textContent = 'Subscribe'; btn.style.background = ''; e.target.reset(); }, 3000);
+    }
+
+    // Contact form
+    function handleContact(e) {
+      e.preventDefault();
+      const btn = e.target.querySelector('button[type="submit"]');
+      btn.textContent = '✓ Message Sent!';
+      btn.style.background = '#2a8a5a';
+      setTimeout(() => { btn.textContent = 'Send Message →'; btn.style.background = ''; }, 3000);
+    }
+  </script>
+</body>
+</html>
